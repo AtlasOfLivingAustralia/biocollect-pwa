@@ -22,7 +22,7 @@
     "@mantine/nprogress": "^9.7.3",
     "@mantine/spotlight": "^9.7.3",
     "@tabler/icons-react": "^3.49.0",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "detect-browser": "^5.3.0",
     "dexie": "^4.4.6",
     "dexie-react-hooks": "^4.4.0",
